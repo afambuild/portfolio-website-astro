@@ -25,4 +25,4 @@ pnpm-debug.log*
 .vscode
 
 # temp files
-todo.md
+/todo.md

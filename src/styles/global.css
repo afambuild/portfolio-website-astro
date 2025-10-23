@@ -1,1 +1,15 @@
 @import "tailwindcss";
+
+@theme {
+  --color-text-primary: #2d3748;
+  --color-text-secondary: #718096;
+  --color-bg: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  @theme {
+    --color-text-primary: #e2e8f0;
+    --color-text-secondary: #a0aec0;
+    --color-bg: #1a202c;
+  }
+}
